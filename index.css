@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Nanum Gothic", sans-serif;
+    color: white;
+}
+
+body {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+}
+.left {
+    width:30% ;
+    height: 100%;
+    background-image: url(./Images/login-bg-6.jpg);
+    background-size: cover;
+    padding: 3rem;
+
+}
+
+
+.right {
+     width:70% ;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+  justify-content: center;
+  padding: 2rem;
+    
+}
+
+.left h1 {
+    font-weight: 400;
+    margin-top: 4rem;
+}
+.content {
+    width: 400px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+   
+    gap: 2rem;
+   
+}
+.content p {
+  font-size: 0.9rem;
+}
+
+.content p a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+.content h2 {
+  font-size: 1.75rem;
+  font-weight: 400;
+}
+
+.button-section {
+    display: flex;
+    flex-direction:row ;
+    gap: 1rem;
+ 
+}
+button { 
+    display: flex;
+    flex-direction: row;
+   gap: .75rem;
+   padding: .6rem;
+    cursor: pointer;
+   background-color:#0d6efd ;
+   border-radius: 8px;
+   border: none;
+  
+}
+
+button:hover {
+ background-color: #025ade;
+}
+button i {
+      padding: .3rem;
+      font-size: 1.2rem;
+}
+
+button span {
+  font-size: 1rem;
+  margin-top: 3px;
+}
+
+.fa-apple {
+      display: flex;
+  align-items: center;
+  justify-content: center;
+    width: 2.5rem;
+    border-radius: 5px;
+    margin-top: 5px;
+  height: 2.5rem;
+  font-size: 1.6rem;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(106, 102, 102);
+}
+.containerdiv {
+    position: relative;
+}
+ .containerdiv p{
+ position: absolute;
+ top: -11px;
+ left: 40px;
+ background-color: #000000;
+ padding: 0 1rem;
+}
+.inputfiled label {
+  margin-bottom: 0.25rem;
+  display: block;
+  font-size: 0.9rem;
+  text-align: left;
+}
+
+.inputfiled {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+ 
+}
+
+.inputfiled input {
+ background-color: #232a31;
+  color: #dae1e3;
+border-radius: 7px;
+  border: none;
+  padding: 1rem;
+}
+
+.checkbox-field {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #f8f9fa;
+}
+
+.checkbox-field input[type="checkbox"] {
+  width: 1rem;
+  height: 1rem;
+  cursor: pointer;
+}
+
+.checkbox-field label a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.submit-btn {
+    width: 140px;
+display: flex;
+  justify-content: center; 
+  align-items: center;
+  padding: 1rem;
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 17px;
+
+}
+
+.submit-btn:hover {
+  background-color: #0b5ed7;
+}
